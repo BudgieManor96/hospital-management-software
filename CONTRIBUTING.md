@@ -54,7 +54,7 @@ We have structured the software to cover every department of a hospital.
 
 ### 🔗 Ready to digitize your clinic?
 
-[![Get Software](https://img.shields.io/badge/🏥_GET_SOFTWARE-11998E?style=for-the-badge&logoColor=white)](https://share.google/OIaGmygSpkqIxSYTv)
+[![Get Software](https://img.shields.io/badge/🏥_GET_SOFTWARE-11998E?style=for-the-badge&logoColor=white)](https://share.google/IHT8zFqW19gOxQQav)
 
 </div>
 
@@ -92,7 +92,7 @@ Once both servers are running, open your browser and navigate to `http://localho
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-38EF7D?style=for-the-badge&logoColor=black)](https://share.google/OIaGmygSpkqIxSYTv)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-38EF7D?style=for-the-badge&logoColor=black)](https://share.google/IHT8zFqW19gOxQQav)
 
 </div>
 
@@ -155,7 +155,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start digitizing today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00C9FF?style=for-the-badge&logoColor=black)](https://share.google/OIaGmygSpkqIxSYTv)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00C9FF?style=for-the-badge&logoColor=black)](https://share.google/IHT8zFqW19gOxQQav)
 
 <sub>Crafted with precision and ❤️ by the Hospital Management Software community</sub>
 
